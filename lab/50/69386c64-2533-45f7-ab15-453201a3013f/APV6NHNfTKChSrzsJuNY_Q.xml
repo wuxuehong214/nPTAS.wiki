@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<annotationresult doc_id="APV6NHNfTKChSrzsJuNY_Q" project_id="e16df313-5216-4bdd-be11-5c023676498b">
+    <content><![CDATA[主诉：双侧腰部痛20年，加重20日。现病史：患者于起病时间：20年前无明显诱因起病缓急：突然出现症状双侧腰部痛，疼痛呈持续性胀痛，痛时伴恶心呕吐，疼痛不向它处放射，伴随症状无尿频、尿急、尿痛、畏寒、发热、血尿、排尿困难，诊治情况发病后在当地医院就医。诊断为双肾结石，经抗炎输液病情缓解。于91年因疼痛复发，在当地医院行左肾碎石术。近20天来症状明显加重。治疗经抗炎、解痉、镇痛等对症处理后无明显效果，为进一步诊断治疗，来我院就诊。门诊以右肾结石、左输尿管结石收住我科。患者自发病以来，精神状态良好，饮食正常，大便正常。]]></content>
+    <annotations>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[精神状态良好]]></entityName>
+            <start>242</start>
+            <end>248</end>
+        </annotation>
+        <annotation>
+            <tagName>症状有</tagName>
+            <entityName><![CDATA[双侧腰部痛20年，加重20]]></entityName>
+            <start>3</start>
+            <end>16</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[无尿频、尿急、尿痛、畏寒、发热、血尿、排尿困难]]></entityName>
+            <start>86</start>
+            <end>109</end>
+        </annotation>
+        <annotation>
+            <tagName>症状有</tagName>
+            <entityName><![CDATA[20年前无明显诱因起病缓急：突然出现症状双侧腰部痛，疼痛呈持续性胀痛，痛时伴恶心呕吐，疼痛不向它处放射]]></entityName>
+            <start>30</start>
+            <end>81</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[饮食正常]]></entityName>
+            <start>249</start>
+            <end>253</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[大便正常]]></entityName>
+            <start>254</start>
+            <end>258</end>
+        </annotation>
+    </annotations>
+</annotationresult>

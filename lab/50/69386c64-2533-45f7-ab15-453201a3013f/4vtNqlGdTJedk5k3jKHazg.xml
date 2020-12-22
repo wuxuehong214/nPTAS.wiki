@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<annotationresult doc_id="4vtNqlGdTJedk5k3jKHazg" project_id="e16df313-5216-4bdd-be11-5c023676498b">
+    <content><![CDATA[主诉：体检发现双肾结石20余天。现病史：患者于20日前健康体检时发现“双肾结石”，无腰痛，无尿频、尿急、尿痛、畏寒、发热、血尿及排尿困难，发病后未做处理。为求手术治疗，来我院就诊。门诊以双肾结石，右肾积水收住我科。患者自发病以来，精神状态良好，饮食正常，大便正常。]]></content>
+    <annotations>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[无腰痛]]></entityName>
+            <start>41</start>
+            <end>44</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[饮食正常]]></entityName>
+            <start>122</start>
+            <end>126</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[精神状态良好]]></entityName>
+            <start>115</start>
+            <end>121</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[无尿频、尿急、尿痛、畏寒、发热、血尿及排尿困难]]></entityName>
+            <start>45</start>
+            <end>68</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[大便正常]]></entityName>
+            <start>127</start>
+            <end>131</end>
+        </annotation>
+    </annotations>
+</annotationresult>

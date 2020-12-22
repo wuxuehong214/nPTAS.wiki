@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<annotationresult doc_id="3rxbpeSbTiWBjFHq64Jjlw" project_id="e16df313-5216-4bdd-be11-5c023676498b">
+    <content><![CDATA[主诉：左侧腰部痛3日。现病史：患者自诉3天前无明显诱因突然出现左侧腰部胀痛，呈阵发性，放射至左下腹及会阴部，感恶心呕吐，呕吐为胃内容物，治疗经抗炎、解痉、镇痛等对症处理后无明显效果，为进一步诊断治疗，来我院就诊。患者自发病以来，精神状态良好，饮食正常，大便正常。]]></content>
+    <annotations>
+        <annotation>
+            <tagName>症状有</tagName>
+            <entityName><![CDATA[左侧腰部痛3日]]></entityName>
+            <start>3</start>
+            <end>10</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[精神状态良好]]></entityName>
+            <start>114</start>
+            <end>120</end>
+        </annotation>
+        <annotation>
+            <tagName>症状有</tagName>
+            <entityName><![CDATA[3天前无明显诱因突然出现左侧腰部胀痛，呈阵发性，放射至左下腹及会阴部，感恶心呕吐，呕吐为胃内容物]]></entityName>
+            <start>19</start>
+            <end>67</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[大便正常]]></entityName>
+            <start>126</start>
+            <end>130</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[饮食正常]]></entityName>
+            <start>121</start>
+            <end>125</end>
+        </annotation>
+    </annotations>
+</annotationresult>

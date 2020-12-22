@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<annotationresult doc_id="eozx09t1RrOAEg0wmSwkaw" project_id="e16df313-5216-4bdd-be11-5c023676498b">
+    <content><![CDATA[主诉：包皮口狭小9年现病史：患儿生后出现包皮口狭窄，排尿时尿线较细，包皮呈球状鼓起，无尿频、尿急、尿痛、畏寒、发热、血尿。门诊以包茎收住我科。覅般情况：患儿自发病以来，精神状态良好，大便正常。]]></content>
+    <annotations>
+        <annotation>
+            <tagName>症状有</tagName>
+            <entityName><![CDATA[排尿时尿线较细，包皮呈球状鼓起]]></entityName>
+            <start>26</start>
+            <end>41</end>
+        </annotation>
+        <annotation>
+            <tagName>体征有</tagName>
+            <entityName><![CDATA[无尿频、尿急、尿痛、畏寒、发热、血尿]]></entityName>
+            <start>42</start>
+            <end>60</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[大便正常]]></entityName>
+            <start>91</start>
+            <end>95</end>
+        </annotation>
+        <annotation>
+            <tagName>体征有</tagName>
+            <entityName><![CDATA[出现包皮口狭窄]]></entityName>
+            <start>18</start>
+            <end>25</end>
+        </annotation>
+        <annotation>
+            <tagName>症状有</tagName>
+            <entityName><![CDATA[包皮口狭小9年]]></entityName>
+            <start>3</start>
+            <end>10</end>
+        </annotation>
+        <annotation>
+            <tagName>症状无</tagName>
+            <entityName><![CDATA[精神状态良好]]></entityName>
+            <start>84</start>
+            <end>90</end>
+        </annotation>
+    </annotations>
+</annotationresult>
