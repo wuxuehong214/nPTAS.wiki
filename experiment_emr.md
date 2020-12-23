@@ -72,17 +72,20 @@ __The detail processes of the experiment as follows!__
 >+ Average annotation time(Seconds)：43
 >+ Corpus from 70 emrs：[Download](lab/terms_detail_70.xls)
 * __Create the training task__
-<br/><img src="lab/lab_70_start.jpg" width = "400" height = "350" alt="" align=center />
+
+ ![train](lab/lab_70_start.jpg) 
 
 * __Choose the algorithm__
-<br/><img src="lab/lab_50_alg.jpg" width = "380" height = "250" alt="" align=center />
+ ![train](lab/lab_50_alg.jpg) 
 
 * __Train the model__
  ![train](lab/lab_70_tasks.jpg) 
 
 * __Report of the model(BiLSTM-CRF & IDCNN-CRF)__
-<br/> <img src="lab/lab_70_report_bilstm.jpg" width = "420" height = "320" alt="" align=center />
-<img src="lab/lab_70_report_idcnn.jpg" width = "420" height = "320" alt="" align=center />
+
+ ![train](lab/lab_70_report_bilstm.jpg) 
+ ![train](lab/lab_70_report_idcnn.jpg) 
+
  
 
 #### 3.2 【90】 emrs are annoatated 
