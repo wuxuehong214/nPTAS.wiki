@@ -7,4 +7,5 @@ Welcome to the nPTAS wiki!
 
 ### Overall architecture
 
-![平台架构](images/product/overall.png)
+![平台架构](images/product/overall.jpg)
+
