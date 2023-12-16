@@ -3,7 +3,7 @@
 
 ## Experimental introduction
 
-* __Data Set__：500 Chinese electronic medical records (including chief complaint and current medical history) were collected from the Internet, and they are all related to Nephrosis. [Download](lab/data/emrs.zip)
+* __Data Set__：500 Chinese electronic medical records (including chief complaint and current medical history) were collected from the Internet, and they are all related to Nephrosis. [Download]()
 * __The targets__：extract the entities of "symptom" and "sign" from the medical records, and to distinguish between "yes"（have the symptom or sign）and "no"（not have the symptom or sign） on nPTAS.
 * __Expreiment process__：the first model is trained when 70 emrs are annotated, and the training process is repeated once every 20 annotated emrs are added
 
@@ -125,7 +125,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：64
 >  + sign_no： 14
 >+ Average annotation time(Seconds)：43
->+ Corpus from 70 emrs：[Download](lab/terms_detail_70.xls)
+>+ Corpus from 70 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_70_start.jpg) 
@@ -150,7 +150,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：89
 >  + sign_no： 15
 >+ Average annotation time(Seconds)：42
->+ Corpus from 90 emrs：[Download](lab/terms_detail_90.xls)
+>+ Corpus from 90 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_90_start.jpg) 
@@ -173,7 +173,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：117
 >  + sign_no： 19
 >+ Average annotation time(Seconds)：42
->+ Corpus from 110 emrs：[Download](lab/terms_detail_110.xls)
+>+ Corpus from 110 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_110_start.jpg) 
@@ -195,7 +195,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：133
 >  + sign_no： 20
 >+ Average annotation time(Seconds)：39
->+ Corpus from 130 emrs：[Download](lab/terms_detail_130.xls)
+>+ Corpus from 130 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_130_start.jpg) 
@@ -217,7 +217,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：153
 >  + sign_no： 22
 >+ Average annotation time(Seconds)：41
->+ Corpus from 150 emrs：[Download](lab/terms_detail_150.xls)
+>+ Corpus from 150 emrs：[Download]()
 
 * __Train the model__
  ![train](lab/lab_150_tasks.jpg) 
@@ -235,7 +235,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：168
 >  + sign_no： 22
 >+ Average annotation time(Seconds)：40
->+ Corpus from 170 emrs：[Download](lab/terms_detail_170.xls)
+>+ Corpus from 170 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_170_start.jpg) 
@@ -257,7 +257,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：182
 >  + sign_no： 26
 >+ Average annotation time(Seconds)：38
->+ Corpus from 190 emrs：[Download](lab/terms_detail_190.xls)
+>+ Corpus from 190 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_190_start.jpg) 
@@ -279,7 +279,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：208
 >  + sign_no： 28
 >+ Average annotation time(Seconds)：37
->+ Corpus from 210 emrs：[Download](lab/terms_detail_210.xls)
+>+ Corpus from 210 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_210_start.jpg) 
@@ -301,7 +301,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：230
 >  + sign_no： 30
 >+ Average annotation time(Seconds)：36
->+ Corpus from 230 emrs：[Download](lab/terms_detail_230.xls)
+>+ Corpus from 230 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_230_start.jpg) 
@@ -323,7 +323,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：253
 >  + sign_no： 31
 >+ Average annotation time(Seconds)：37
->+ Corpus from 250 emrs：[Download](lab/terms_detail_250.xls)
+>+ Corpus from 250 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_250_start.jpg) 
@@ -345,7 +345,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：282
 >  + sign_no： 33
 >+ Average annotation time(Seconds)：35
->+ Corpus from 270 emrs：[Download](lab/terms_detail_270.xls)
+>+ Corpus from 270 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_270_start.jpg) 
@@ -367,7 +367,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：294
 >  + sign_no： 38
 >+ Average annotation time(Seconds)：33
->+ Corpus from 290 emrs：[Download](lab/terms_detail_290.xls)
+>+ Corpus from 290 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_290_start.jpg) 
@@ -389,7 +389,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：315
 >  + sign_no： 41
 >+ Average annotation time(Seconds)：36
->+ Corpus from 310 emrs：[Download](lab/terms_detail_310.xls)
+>+ Corpus from 310 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_310_start.jpg) 
@@ -411,7 +411,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：333
 >  + sign_no： 43
 >+ Average annotation time(Seconds)：33
->+ Corpus from 330 emrs：[Download](lab/terms_detail_330.xls)
+>+ Corpus from 330 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_330_start.jpg) 
@@ -433,7 +433,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：353
 >  + sign_no：44
 >+ Average annotation time(Seconds)：34
->+ Corpus from 350 emrs：[Download](lab/terms_detail_350.xls)
+>+ Corpus from 350 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_350_start.jpg) 
@@ -455,7 +455,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：375
 >  + sign_no：45
 >+ Average annotation time(Seconds)：31
->+ Corpus from 370 emrs：[Download](lab/terms_detail_370.xls)
+>+ Corpus from 370 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_370_start.jpg) 
@@ -477,7 +477,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：388
 >  + sign_no：46
 >+ Average annotation time(Seconds)：32
->+ Corpus from 390 emrs：[Download](lab/terms_detail_390.xls)
+>+ Corpus from 390 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_390_start.jpg) 
@@ -500,7 +500,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：410
 >  + sign_no：46
 >+ Average annotation time(Seconds)：32
->+ Corpus from 410 emrs：[Download](lab/terms_detail_410.xls)
+>+ Corpus from 410 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_410_start.jpg) 
@@ -523,7 +523,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：432
 >  + sign_no：51
 >+ Average annotation time(Seconds)：29
->+ Corpus from 430 emrs：[Download](lab/terms_detail_430.xls)
+>+ Corpus from 430 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_430_start.jpg) 
@@ -545,7 +545,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：449
 >  + sign_no：54
 >+ Average annotation time(Seconds)：31
->+ Corpus from 450 emrs：[Download](lab/terms_detail_450.xls)
+>+ Corpus from 450 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_450_start.jpg) 
@@ -566,7 +566,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：468
 >  + sign_no：58
 >+ Average annotation time(Seconds)：27
->+ Corpus from 470 emrs：[Download](lab/terms_detail_470.xls)
+>+ Corpus from 470 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_470_start.jpg) 
@@ -588,7 +588,7 @@ __The detail processes of the experiment as follows!__
 >  + sign_yes：481
 >  + sign_no：59
 >+ Average annotation time(Seconds)：28
->+ Corpus from 500 emrs：[Download](lab/terms_detail_500.xls)
+>+ Corpus from 500 emrs：[Download]()
 * __Create the training task__
 
  ![task](lab/lab_500_start.jpg) 
